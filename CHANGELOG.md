@@ -3,6 +3,16 @@
 All notable changes to Adhvo (called Pathik in 2.x and Humanizer before that). Format: [Keep a Changelog](https://keepachangelog.com), versioning: [Semantic Versioning](https://semver.org).
 The web app, server and Android app share one product version. Android `versionCode` increases by one every release.
 
+## [3.1.0] — 2026-12-30 · Android versionCode 37
+### Added
+- Current AI models that run on your phone, in a list that refreshes itself every day. Try again after a failed answer. A backup of everything in one file.
+### Fixed
+- Gemma 4 downloads failed at the end. The app closed when storage ran out while a model got ready.
+
+## [3.0.2] — 2026-12-30 · Android versionCode 36
+### Changed
+- Smaller buttons, rows and switches, so more fits on a screen.
+
 ## [3.0.0] — 2026-12-30 · Android versionCode 35
 ### Changed
 - Pathik is now **Adhvo**. Only the name and the lettering changed: the traveller stays, and so do your chats, files, packs and settings. Phones update as usual.

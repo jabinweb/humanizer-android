@@ -1,7 +1,13 @@
 # Changelog
 
-All notable changes to Humanizer. Format: [Keep a Changelog](https://keepachangelog.com), versioning: [Semantic Versioning](https://semver.org).
+All notable changes to Pathik (called Humanizer before 2.0). Format: [Keep a Changelog](https://keepachangelog.com), versioning: [Semantic Versioning](https://semver.org).
 The web app, server and Android app share one product version. Android `versionCode` increases by one every release.
+
+## [2.0.0] — 2026-12-29 · Android versionCode 29
+### Changed
+- Humanizer is now **Pathik**, with a new icon and a new start screen. Chats, files, packs and settings stay as they are, and phones update as usual.
+
+What changed in the versions between 1.7.2 and 2.0.0 is on the [releases page](https://github.com/jabinweb/humanizer-android/releases).
 
 ## [1.7.2] — 2026-11-11 · Android versionCode 11
 ### Changed

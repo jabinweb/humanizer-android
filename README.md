@@ -1,35 +1,39 @@
-# Humanizer for Android
+<img src="icon.svg" width="88" alt="">
 
-[![Latest release](https://img.shields.io/github/v/release/jabinweb/humanizer-android?label=latest&color=2354D9)](https://github.com/jabinweb/humanizer-android/releases/latest) · [Changelog](CHANGELOG.md) · versions follow [SemVer](https://semver.org)
+# Pathik
 
-Make AI-written text sound human — write, humanize and polish, on your phone.
+[![Latest release](https://img.shields.io/github/v/release/jabinweb/humanizer-android?label=latest&color=2354D9)](https://github.com/jabinweb/humanizer-android/releases/latest) · [All releases](https://github.com/jabinweb/humanizer-android/releases) · versions follow [SemVer](https://semver.org)
 
-**[⬇ Download the full app](https://github.com/jabinweb/humanizer-android/releases/latest/download/Humanizer.apk)** · Android 8.0+ (arm64) · ~28 MB — runs AI models on your phone
+Your private AI guide, even offline. *Pathik* (पथिक) is Hindi and Sanskrit for a traveller. **Called Humanizer before version 2.0:** the same app, and your data stays when you update.
 
-**[⬇ Download Lite](https://github.com/jabinweb/humanizer-android/releases/latest/download/Humanizer-Lite.apk)** · Android 8.0+ (any phone) · ~1.5 MB — no on-phone AI; use the built-in engine, Ollama on your Wi-Fi, or your own API key
+## Download
+
+| | |
+|---|---|
+| **Android, Lite** (most people) | [Pathik-Lite.apk](https://github.com/jabinweb/humanizer-android/releases/latest/download/Pathik-Lite.apk) · about 15 MB · uses cloud AI, or AI on your computer |
+| **Android, Full** | [Pathik.apk](https://github.com/jabinweb/humanizer-android/releases/latest/download/Pathik.apk) · about 90 MB · also runs AI models on the phone |
+| **Mac and Windows** | newest `desktop-v…` on the [releases page](https://github.com/jabinweb/humanizer-android/releases) |
+| **In a browser** | [ai.jabin.org](https://ai.jabin.org) |
+
+Android 8.0 or newer.
 
 ## What it does
-- **Studio** — paste text, pick a tone and strength, see an AI-likelihood score before → after, with a word-level diff and highlighted AI-sounding phrases.
-- **Attach files & images** — text, Word, PDF and photos (to models that can see images), plus voice input and sharing into the app from any other app.
-- **Chat first** — ask it to write something, then keep going: *"humanize this"*, *"shorter"*, *"summarize"*, *"translate to Spanish"*.
-- **Humanize anywhere** — select text in any app and choose **Humanize** from the selection menu, then replace it in place.
-- **AI on your phone** — download Qwen, DeepSeek-R1, Phi-4 mini or TinyLlama and run them fully offline. The app reads your phone's RAM and storage and tells you which will run well. Downloads are resumable and checksum-verified.
-- **Privacy Shield** — emails, phone and card numbers, IDs and API keys are masked on your phone before text goes to any cloud AI, then restored in the answer.
-- **Checks that run on-device** — reading level, "needs a source" flags for statistics and citations, and a writing receipt (hashed, timestamped record of your edits).
-- **Your engine, your choice** — a free built-in engine, Ollama running on your own computer (auto-discovered on your Wi-Fi), or your own OpenAI / Anthropic / Gemini / OpenRouter key.
-- **Write like me** — learns your style from a sample of your writing.
-- **Accounts & sync** — optional email + password; syncs history and voice with the web app. API keys never leave your phone.
+- **Chat** with the AI you choose: a free built-in one, Ollama on your own computer, a model on the phone (Full), or your own OpenAI, Anthropic, Gemini or OpenRouter key.
+- **Knowledge without internet:** keep Wikipedia, NHS medicines, travel guides and more on the device, read them, and ask them questions.
+- **Offline maps, medicines and translation.**
+- **Courses with flashcards, linked notes, PDF tools, data tools and a whiteboard.**
+- **Humanize:** rewrite text in your own voice, in the app or from the selection menu of any app.
+- **Privacy Shield:** emails, phone and card numbers and API keys are masked before text goes to a cloud AI.
 
-## Install
-1. Download `Humanizer.apk` above on your phone.
-2. Open it. Android will ask you to allow installs from your browser/files app — this is normal for apps outside the Play Store.
-3. Open **Humanizer**.
+## Install on Android
+1. Download one of the files above on your phone and open it.
+2. Android asks you to allow installs from your browser or files app. This is normal for apps outside the Play Store.
+3. Open **Pathik**: look for the traveller with a backpack.
 
-## Versions
-Every release is tagged `vMAJOR.MINOR.PATCH` and ships versioned files — `Humanizer-1.7.2.apk` (full) and `Humanizer-1.7.2-lite.apk` — plus unversioned aliases (`Humanizer.apk`, `Humanizer-Lite.apk`) that always point to the newest. Pick a specific version from [Releases](https://github.com/jabinweb/humanizer-android/releases) if you need to pin or roll back.
+Each release also has the same files named `Humanizer-…`. They are there so that phones with an older version can find the update.
 
 ## Verify your download (optional)
-SHA-256 of the APK is in `Humanizer.apk.sha256`. The app is signed with this certificate (SHA-256):
+Every release has a `SHA256SUMS.txt`. The Android app is signed with this certificate (SHA-256):
 
 ```
 349560b1e6c5ccc7f2840c1cb38d65b7c37e745ee76495e23de10458fc421e53

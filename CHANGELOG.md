@@ -1,7 +1,11 @@
 # Changelog
 
-All notable changes to Pathik (called Humanizer before 2.0). Format: [Keep a Changelog](https://keepachangelog.com), versioning: [Semantic Versioning](https://semver.org).
+All notable changes to Adhvo (called Pathik in 2.x and Humanizer before that). Format: [Keep a Changelog](https://keepachangelog.com), versioning: [Semantic Versioning](https://semver.org).
 The web app, server and Android app share one product version. Android `versionCode` increases by one every release.
+
+## [3.0.0] — 2026-12-30 · Android versionCode 35
+### Changed
+- Pathik is now **Adhvo**. Only the name and the lettering changed: the traveller stays, and so do your chats, files, packs and settings. Phones update as usual.
 
 ## [2.0.0] — 2026-12-29 · Android versionCode 29
 ### Changed

@@ -3,6 +3,12 @@
 All notable changes to Adhvo (called Pathik in 2.x and Humanizer before that). Format: [Keep a Changelog](https://keepachangelog.com), versioning: [Semantic Versioning](https://semver.org).
 The web app, server and Android app share one product version. Android `versionCode` increases by one every release.
 
+## [3.2.0] — 2026-12-30 · Android versionCode 38
+### Added
+- Chats with a model on your phone go much further, and you can ask more about a photo. Speech becomes text on the phone itself. Adhvo can time a model on the graphics chip and use it when it is faster.
+### Fixed
+- Small models rambled on for minutes. "Remind me, what is …?" was saved as a task.
+
 ## [3.1.0] — 2026-12-30 · Android versionCode 37
 ### Added
 - Current AI models that run on your phone, in a list that refreshes itself every day. Try again after a failed answer. A backup of everything in one file.

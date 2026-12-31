@@ -3,6 +3,13 @@
 All notable changes to Adhvo (called Pathik in 2.x and Humanizer before that). Format: [Keep a Changelog](https://keepachangelog.com), versioning: [Semantic Versioning](https://semver.org).
 The web app, server and Android app share one product version. Android `versionCode` increases by one every release.
 
+## [3.3.0] — 2026-12-31 · Android versionCode 39
+### Fixed
+- Only 50 chats were kept and the oldest silently deleted; there is no limit now. An interrupted save can't empty chats, goals or the vault.
+- Turning the phone cleared what you were typing. A model's memory is given back in the background.
+### Added
+- One backup file for phone and website. Change your password and sign out other devices.
+
 ## [3.2.0] — 2026-12-30 · Android versionCode 38
 ### Added
 - Chats with a model on your phone go much further, and you can ask more about a photo. Speech becomes text on the phone itself. Adhvo can time a model on the graphics chip and use it when it is faster.

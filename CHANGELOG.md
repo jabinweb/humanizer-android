@@ -3,6 +3,11 @@
 All notable changes to Adhvo (called Pathik in 2.x and Humanizer before that). Format: [Keep a Changelog](https://keepachangelog.com), versioning: [Semantic Versioning](https://semver.org).
 The web app, server and Android app share one product version. Android `versionCode` increases by one every release.
 
+## [3.3.2] — 2027-01-01 · Android versionCode 41
+### Fixed
+- A question was lost when you started a new chat or closed the app before its answer was complete. It is saved the moment you send it.
+- Stop deleted the answer; now what was written stays. "Try again" works in older chats too, and a failed retry keeps the old answer.
+
 ## [3.3.1] — 2027-01-01 · Android versionCode 40
 ### Changed
 - While you wait for an answer, the app says what it is doing instead of showing three dots, and answers flow onto the screen evenly.

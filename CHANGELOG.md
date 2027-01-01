@@ -3,6 +3,12 @@
 All notable changes to Adhvo (called Pathik in 2.x and Humanizer before that). Format: [Keep a Changelog](https://keepachangelog.com), versioning: [Semantic Versioning](https://semver.org).
 The web app, server and Android app share one product version. Android `versionCode` increases by one every release.
 
+## [3.3.1] — 2027-01-01 · Android versionCode 40
+### Changed
+- While you wait for an answer, the app says what it is doing instead of showing three dots, and answers flow onto the screen evenly.
+### Fixed
+- Scrolling back while an answer is being written no longer jumps to the end.
+
 ## [3.3.0] — 2026-12-31 · Android versionCode 39
 ### Fixed
 - Only 50 chats were kept and the oldest silently deleted; there is no limit now. An interrupted save can't empty chats, goals or the vault.
